@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f5f7fb;
+}
+
+.navbar {
+  background: #102a43;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 23px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  color: #61dafb;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 420px;
+  background: linear-gradient(120deg, #102a43, #2874a6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero h2 {
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f0b429;
+  color: #102a43;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffd166;
+}
+
+section {
+  padding: 55px 8%;
+  text-align: center;
+}
+
+section h2 {
+  color: #102a43;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+section > p {
+  max-width: 850px;
+  margin: 10px auto;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  width: 230px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+.card h3 {
+  color: #2874a6;
+  margin-bottom: 10px;
+}
+
+.notice {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-left: 5px solid #f0b429;
+  text-align: left;
+  border-radius: 5px;
+}
+
+.notice p {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+#contactForm {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#formMessage {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+.note {
+  color: #666;
+  font-size: 13px;
+}
+
+footer {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 850px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar ul {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    padding-top: 15px;
+  }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
